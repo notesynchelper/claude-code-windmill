@@ -29,7 +29,7 @@ your-project/
 cd your-project/.claude/skills
 
 # Clone this repository
-git clone https://github.com/<your-username>/claude-code-windmill.git windmill-cli
+git clone https://github.com/notesynchelper/claude-code-windmill.git windmill-cli
 ```
 
 ## Configuration
